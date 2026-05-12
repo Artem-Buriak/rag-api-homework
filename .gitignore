@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+data/faiss.index
+data/chunks.json
+data/usage.db
+suspicious_requests.log
+suspicious_responses.log
+.venv/
+venv/
